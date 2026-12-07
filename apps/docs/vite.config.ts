@@ -6,6 +6,7 @@ const uiEntry = decodeURIComponent(
 );
 
 export default defineConfig({
+  base: "./",
   plugins: [solidPlugin()],
   resolve: {
     alias: [
