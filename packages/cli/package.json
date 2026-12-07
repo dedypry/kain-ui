@@ -1,6 +1,6 @@
 {
   "name": "kain-ui",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "CLI installer for Kain UI — modern SolidJS components built with Tailwind CSS and @kobalte/core.",
   "license": "MIT",
   "type": "module",
