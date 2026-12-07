@@ -7,7 +7,7 @@
     "apps/*"
   ],
   "scripts": {
-    "build:cli": "bun run --filter kain-ui build",
+    "build:cli": "bun run --filter kain-cli build",
     "build:docs": "bun run --filter @kain/docs build",
     "dev:docs": "bun run --filter @kain/docs dev",
     "typecheck": "bun run --filter '*' typecheck",

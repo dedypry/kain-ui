@@ -1,4 +1,4 @@
-@import "@kain-ui/ui/styles/kain.css";
+@import "kain-ui/styles/kain.css";
 
 @tailwind base;
 @tailwind components;

@@ -1,6 +1,6 @@
 import { createSignal } from "solid-js";
 import { Check, Copy } from "lucide-solid";
-import { cn } from "@kain-ui/ui";
+import { cn } from "kain-ui";
 
 export interface CopyButtonProps {
   text: string;

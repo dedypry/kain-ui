@@ -65,13 +65,13 @@ jobs:
           bun run typecheck
           bun run build:cli
 
-      - name: Publish @kain-ui/ui to npm
+      - name: Publish kain-ui to npm
         working-directory: packages/ui
         run: npm publish --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
-      - name: Publish kain-ui CLI to npm
+      - name: Publish kain-cli to npm
         working-directory: packages/cli
         run: npm publish --access public
         env:

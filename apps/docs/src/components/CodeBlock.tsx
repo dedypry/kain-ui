@@ -1,5 +1,5 @@
 import { For, Show } from "solid-js";
-import { cn } from "@kain-ui/ui";
+import { cn } from "kain-ui";
 import { CopyButton } from "./CopyButton";
 
 export interface CodeBlockProps {

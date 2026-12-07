@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@kain-ui/ui": "workspace:*",
+    "kain-ui": "workspace:*",
     "lucide-solid": "^0.468.0",
     "solid-js": "^1.9.5"
   },

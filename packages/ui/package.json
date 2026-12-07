@@ -1,5 +1,5 @@
 {
-  "name": "@kain-ui/ui",
+  "name": "kain-ui",
   "version": "0.1.2",
   "publishConfig": {
     "access": "public"

@@ -7,7 +7,7 @@ import { runListCommand } from "./commands/list";
 const program = new Command();
 
 program
-  .name("kain-ui")
+  .name("kain-cli")
   .description(
     "CLI for adding accessible, softly designed SolidJS components from Kain UI.",
   )

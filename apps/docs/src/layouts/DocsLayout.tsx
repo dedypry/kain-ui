@@ -7,7 +7,7 @@ import {
   DialogTitle,
   Input,
   cn,
-} from "@kain-ui/ui";
+} from "kain-ui";
 import {
   AlertCircle,
   AlignLeft,

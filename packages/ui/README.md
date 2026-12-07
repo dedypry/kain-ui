@@ -1,9 +1,9 @@
-# @kain-ui/ui
+# kain-ui
 
 Modern, accessible **SolidJS** UI component library built with **Tailwind CSS** and **@kobalte/core**.
 
 [![Docs](https://img.shields.io/badge/Docs-dedypry.github.io%2Fkain--ui-006FEE?style=flat-square)](https://dedypry.github.io/kain-ui/)
-[![npm version](https://img.shields.io/npm/v/@kain-ui/ui?style=flat-square&color=10B981)](https://www.npmjs.com/package/@kain-ui/ui)
+[![npm version](https://img.shields.io/npm/v/kain-ui?style=flat-square&color=10B981)](https://www.npmjs.com/package/kain-ui)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](https://github.com/dedypry/kain-ui/blob/main/LICENSE)
 
 👉 **Live Documentation & Interactive Playground:** [https://dedypry.github.io/kain-ui/](https://dedypry.github.io/kain-ui/)
@@ -28,16 +28,16 @@ Read the full interactive guide at [Quick Start Docs](https://dedypry.github.io/
 
 ```bash
 # Bun (recommended)
-bun add @kain-ui/ui
+bun add kain-ui
 
 # npm
-npm install @kain-ui/ui
+npm install kain-ui
 
 # pnpm
-pnpm add @kain-ui/ui
+pnpm add kain-ui
 
 # yarn
-yarn add @kain-ui/ui
+yarn add kain-ui
 ```
 
 ### 2. Import Theme Styles
@@ -45,7 +45,7 @@ yarn add @kain-ui/ui
 Import the Kain UI stylesheet in your main CSS file (e.g. `src/index.css`):
 
 ```css
-@import "@kain-ui/ui/styles/kain.css";
+@import "kain-ui/styles/kain.css";
 
 @tailwind base;
 @tailwind components;
@@ -54,7 +54,7 @@ Import the Kain UI stylesheet in your main CSS file (e.g. `src/index.css`):
 
 ### 3. Configure Tailwind Content
 
-Add `@kain-ui/ui` to your `tailwind.config.ts` so Tailwind scans component classes:
+Add `kain-ui` to your `tailwind.config.ts` so Tailwind scans component classes:
 
 ```ts
 export default {
@@ -62,7 +62,7 @@ export default {
   content: [
     "./index.html",
     "./src/**/*.{ts,tsx}",
-    "./node_modules/@kain-ui/ui/src/**/*.{ts,tsx}",
+    "./node_modules/kain-ui/src/**/*.{ts,tsx}",
   ],
 };
 ```
@@ -79,7 +79,7 @@ import {
   Input,
   notify,
   NotificationHost,
-} from "@kain-ui/ui";
+} from "kain-ui";
 
 export function App() {
   return (
@@ -150,7 +150,7 @@ Explore interactive playgrounds and code examples for every component on the doc
 
 - **Documentation**: https://dedypry.github.io/kain-ui/
 - **GitHub Repository**: https://github.com/dedypry/kain-ui
-- **CLI Package**: [`kain-ui`](https://www.npmjs.com/package/kain-ui)
+- **CLI Package**: [`kain-cli`](https://www.npmjs.com/package/kain-cli)
 
 ## License
 
