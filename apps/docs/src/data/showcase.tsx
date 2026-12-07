@@ -128,7 +128,7 @@ const RAW_SHOWCASE_ITEMS: ComponentShowcaseItem[] = [
     category: "Action",
     description:
       "Accessible button supporting semantic colors, variants (solid, outline, ghost, flat), sizes, and radius options.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { Button } from "@kain";',
     preview: () => {
       const [clicks, setClicks] = createSignal(0);
@@ -231,7 +231,7 @@ export function ButtonDemo() {
     category: "Form",
     description:
       "Clean text input with a thin border line, built-in label, required asterisk, start/end content slots, and validation error state.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { Input } from "@kain";',
     preview: () => {
       const [email, setEmail] = createSignal("hello@kain.dev");
@@ -343,7 +343,7 @@ export function InputDemo() {
     category: "Form",
     description:
       "Accessible form label styled with crisp legibility and automatic peer-disabled states.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { Label } from "@kain";',
     preview: () => (
       <div class="w-full max-w-sm space-y-3 rounded-xl border border-border/70 bg-card p-5">
@@ -376,7 +376,7 @@ export function LabelDemo() {
     category: "Layout",
     description:
       "Layered surface container with soft elevation and composable Header, Title, Description, Content, and Footer.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { Card, CardHeader, CardTitle, CardContent } from "@kain";',
     preview: () => {
       const [saved, setSaved] = createSignal(false);
@@ -455,7 +455,7 @@ export function CardDemo() {
     category: "Feedback",
     description:
       "Compact label for statuses and categories with semantic colors, variants (solid, outline, ghost, flat), sizes, and radius.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { Badge } from "@kain";',
     preview: () => (
       <div class="flex flex-col items-center gap-5">
@@ -504,7 +504,7 @@ export function BadgeDemo() {
     category: "Overlay",
     description:
       "Accessible Dialog powered by @kobalte/core/dialog with sizes, backdrops, placement, scroll behavior, useDisclosure, and classNames.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement:
       'import { Dialog, DialogContent, DialogHeader, DialogBody, DialogFooter, useDisclosure } from "@kain";',
     globalCss: `:root {
@@ -729,7 +729,7 @@ export function DialogDemo() {
     category: "Navigation",
     description:
       "Keyboard-accessible tabbed panels built on @kobalte/core/tabs with clean pill elevation.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { Tabs, TabsList, TabsTrigger, TabsContent } from "@kain";',
     preview: () => (
       <Tabs defaultValue="account" class="w-full max-w-md">
@@ -794,7 +794,7 @@ export function TabsDemo() {
     category: "Form",
     description:
       "Accessible single-component toggle switch powered by @kobalte/core/switch with label, description, semantic colors, sizes, validation, and classNames.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { Switch } from "@kain";',
     preview: () => {
       const [autoUpdates, setAutoUpdates] = createSignal(true);
@@ -873,7 +873,7 @@ export function SwitchDemo() {
     category: "Form",
     description:
       "Accessible single & multi-select dropdown powered by @kobalte/core/select with chips, label, required indicator, validation, and classNames.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { Select } from "@kain";',
     preview: () => {
       const [framework, setFramework] = createSignal<string | null>("solid");
@@ -977,7 +977,7 @@ export function SelectDemo() {
     category: "Form",
     description:
       "Searchable single & multi-select combobox powered by @kobalte/core/combobox with live filtering, chips, clear button, and validation.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { Autocomplete } from "@kain";',
     preview: () => {
       const [city, setCity] = createSignal<string | null>("jakarta");
@@ -1084,7 +1084,7 @@ export function AutocompleteDemo() {
     category: "Overlay",
     description:
       "Imperative SweetAlert-style confirm() function returning a Promise ({ isConfirmed, isDismissed }), supporting icons, chaining, and semantic or custom hex button colors.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { confirm } from "@kain";',
     preview: () => {
       const [lastResult, setLastResult] = createSignal<string>(
@@ -1114,7 +1114,7 @@ export function AutocompleteDemo() {
           },
           {
             title: "Publish release v0.1.0?",
-            text: "This will deploy @kain/ui to the public registry.",
+            text: "This will deploy @kain-ui/ui to the public registry.",
             icon: "info",
             confirmButtonColor: "primary",
             cancelButtonColor: "secondary",
@@ -1198,7 +1198,7 @@ export function ConfirmDialogDemo() {
     category: "Feedback",
     description:
       "Imperative toast notifications via notify() with semantic colors, 6 placements, pause-on-hover, action buttons, and shorthand helpers (notify.success, notify.error, notify.warning, notify.info).",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { notify } from "@kain";',
     preview: () => {
       const placements: NotifyPlacement[] = [
@@ -1394,7 +1394,7 @@ export function NotificationDemo() {
     category: "Feedback",
     description:
       "Inline feedback banner with semantic colors, variants (flat, solid, outline, faded), closable state, endContent actions, and classNames.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { Alert } from "@kain";',
     preview: () => {
       const [showClosable, setShowClosable] = createSignal(true);
@@ -1483,7 +1483,7 @@ export function AlertDemo() {
     category: "Action",
     description:
       "Groups related buttons seamlessly with shared color, variant, size, radius, disabled state, and horizontal or vertical orientation.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { Button, ButtonGroup } from "@kain";',
     preview: () => {
       const [activeView, setActiveView] = createSignal<"day" | "week" | "month">(
@@ -1588,7 +1588,7 @@ export function ButtonGroupDemo() {
     category: "Form",
     description:
       "One-time password input with auto-advance, clipboard paste, keyboard navigation, optional masking, separator, validation, and classNames.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { InputOtp } from "@kain";',
     preview: () => {
       const [otp, setOtp] = createSignal("");
@@ -1661,7 +1661,7 @@ export function InputOtpDemo() {
     category: "Form",
     description:
       "Text input with built-in debounce delay (default 1000ms), inheriting all Input props (label, validation, start/end content, classNames) plus pending spinner and clear button.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { InputDebounce } from "@kain";',
     preview: () => {
       const [immediate, setImmediate] = createSignal("");
@@ -1762,7 +1762,7 @@ export function InputDebounceDemo() {
     category: "Form",
     description:
       "Multi-line text input with a thin border line, optional auto-resize, character counter, label, required asterisk, validation error state, and classNames.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { Textarea } from "@kain";',
     preview: () => {
       const [bio, setBio] = createSignal(
@@ -1843,7 +1843,7 @@ export function TextareaDemo() {
     category: "Overlay",
     description:
       "Accessible dropdown menu powered by @kobalte/core/dropdown-menu with icons, descriptions, keyboard shortcuts, checkbox items, and semantic item colors.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement:
       'import { Dropdown, DropdownTrigger, DropdownContent, DropdownItem } from "@kain";',
     preview: () => {
@@ -1959,7 +1959,7 @@ export function DropdownDemo() {
     category: "Overlay",
     description:
       "Accessible floating popover powered by @kobalte/core/popover with smooth entrance/exit transitions, optional arrow, close button, and rich interactive content.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement:
       'import { Popover, PopoverTrigger, PopoverContent } from "@kain";',
     preview: () => {
@@ -2056,7 +2056,7 @@ export function PopoverDemo() {
     category: "Layout",
     description:
       "Accessible collapsible accordion powered by @kobalte/core/accordion with smooth height animations, subtitles, startContent icons, multiple mode, and 4 visual variants (light, bordered, splitted, shadow).",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement:
       'import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@kain";',
     preview: () => {
@@ -2100,7 +2100,7 @@ export function PopoverDemo() {
             <AccordionItem value="item-1">
               <AccordionTrigger
                 startContent={<Sparkles />}
-                subtitle="Single package install via @kain/ui"
+                subtitle="Single package install via @kain-ui/ui"
               >
                 What is Kain UI?
               </AccordionTrigger>
@@ -2178,7 +2178,7 @@ export function AccordionDemo() {
     category: "Form",
     description:
       "IDR-formatted numeric input that displays thousands separators live (e.g. 1.000) while outputting a clean JavaScript number (1000). Inherits all Input props including startContent, validation, and classNames.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { InputNumber } from "@kain";',
     preview: () => {
       const [price, setPrice] = createSignal(1000);
@@ -2263,7 +2263,7 @@ export function InputNumberDemo() {
     category: "Form",
     description:
       "Password input with built-in show/hide visibility toggle, optional 4-bar strength meter, thin border line, validation, and full Input props support.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { InputPassword } from "@kain";',
     preview: () => {
       const [newPassword, setNewPassword] = createSignal("KainUI#2026");
@@ -2328,7 +2328,7 @@ export function InputPasswordDemo() {
     category: "Form",
     description:
       "Accessible Checkbox and CheckboxGroup powered by @kobalte/core/checkbox with semantic colors, sizes, radius, indeterminate state, line-through, validation, and classNames.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { Checkbox, CheckboxGroup } from "@kain";',
     preview: () => {
       const allPermissions = ["read", "write", "deploy"];
@@ -2451,7 +2451,7 @@ export function CheckboxDemo() {
     category: "Form",
     description:
       "Accessible Radio and RadioGroup powered by @kobalte/core/radio-group with semantic colors, sizes, horizontal/vertical orientation, descriptions, options shorthand, and validation.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { Radio, RadioGroup } from "@kain";',
     preview: () => {
       const [plan, setPlan] = createSignal("pro");
@@ -2547,7 +2547,7 @@ export function RadioDemo() {
     category: "Form",
     description:
       "Pattern-masked text input (e.g. 000.00-000.00, NPWP, phone, date) supporting digit (0/9), letter (A/a), and alphanumeric (*) tokens with clean backspace, paste, and validation.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { InputMask } from "@kain";',
     preview: () => {
       const [code, setCode] = createSignal("123.45-678.90");
@@ -2632,7 +2632,7 @@ export function InputMaskDemo() {
     category: "Form",
     description:
       "Drag-and-drop file & image upload dropzone supporting max count, maxSize validation, accept filters, in-dropzone previews (image thumbnails or file badges), and classNames.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: 'import { FileUpload } from "@kain";',
     preview: () => {
       const sampleTxtBlob = new Blob(
@@ -2768,7 +2768,7 @@ export function FileUploadDemo() {
     category: "Layout",
     description:
       "Composable List, ListItem, ListSection, and ListSeparator supporting variants (bordered, flat, shadow), dividers, single or multiple selection, start/end content, descriptions, shortcuts, links, and semantic colors.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: `import { List, ListItem, ListSection, ListSeparator } from "@kain";`,
     preview: () => {
       const [variant, setVariant] = createSignal<ListVariant>("bordered");
@@ -3019,7 +3019,7 @@ export function ListDemo() {
     category: "Layout",
     description:
       "User Avatar and overlapping AvatarGroup with graceful image fallback, auto-generated initials, custom fallback icon, sizes, radius, semantic colors, bordered ring, and status indicators.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: `import { Avatar, AvatarGroup } from "@kain";`,
     preview: () => {
       const [radius, setRadius] = createSignal<AvatarRadius>("full");
@@ -3262,7 +3262,7 @@ export function AvatarDemo() {
     category: "Navigation",
     description:
       "Collapsible application Sidebar supporting data-driven header, items (with recursive nested children), and footer props as well as composable subcomponents.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: `import { Sidebar, SidebarProvider, SidebarTrigger, useSidebar, type SidebarItemConfig } from "@kain";`,
     preview: () => {
       const [variant, setVariant] = createSignal<SidebarVariant>("default");
@@ -3578,7 +3578,7 @@ export function AppLayout() {
     category: "Navigation",
     description:
       "Responsive top Navbar supporting data-driven brand/items/endContent props and composable subcomponents, with default/floating/transparent variants, frosted blur, active state, and smooth mobile menu drawer.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: `import { Navbar, type NavbarItemConfig } from "@kain";`,
     preview: () => {
       const [variant, setVariant] = createSignal<NavbarVariant>("default");
@@ -3760,7 +3760,7 @@ export function NavbarDemo() {
     category: "Overlay",
     description:
       "Accessible hover & focus Tooltip powered by @kobalte/core/tooltip with 12 placements, semantic colors, sizes, radius, arrow indicator, custom open/close delays, and rich JSX content.",
-    installCommand: "bun add @kain/ui",
+    installCommand: "bun add @kain-ui/ui",
     importStatement: `import { Tooltip } from "@kain";`,
     preview: () => {
       const [showArrow, setShowArrow] = createSignal(true);

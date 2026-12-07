@@ -1,5 +1,5 @@
 import { createSignal, For } from "solid-js";
-import { cn } from "@kain/ui";
+import { cn } from "@kain-ui/ui";
 import { CopyButton } from "./CopyButton";
 
 export type PackageManagerTab = "bun" | "pnpm" | "npm" | "yarn";

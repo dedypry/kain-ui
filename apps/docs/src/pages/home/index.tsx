@@ -24,7 +24,7 @@ import {
   TabsList,
   TabsTrigger,
   cn,
-} from "@kain/ui";
+} from "@kain-ui/ui";
 import {
   ArrowRight,
   Check,
@@ -84,7 +84,7 @@ export function HomePage(props: HomePageProps) {
 
   async function copyInitCmd() {
     try {
-      await navigator.clipboard.writeText("bun add @kain/ui");
+      await navigator.clipboard.writeText("bun add @kain-ui/ui");
       setCopiedInit(true);
       setTimeout(() => setCopiedInit(false), 1800);
     } catch {
@@ -108,7 +108,7 @@ export function HomePage(props: HomePageProps) {
     },
     {
       title: "One-Line Install",
-      subtitle: "Install once with bun add @kain/ui and import directly.",
+      subtitle: "Install once with bun add @kain-ui/ui and import directly.",
       gradient: "from-[#A78BFA] via-[#8B5CF6] to-[#6D28D9]",
     },
     {
@@ -245,7 +245,7 @@ export function HomePage(props: HomePageProps) {
             class="kain-surface inline-flex h-11 items-center gap-2.5 rounded-full border border-black/[0.06] px-5 font-mono text-sm text-foreground transition-all hover:bg-black/[0.08] dark:border-white/[0.08] dark:hover:bg-white/[0.1]"
           >
             <Terminal class="size-4 text-[#0485F7]" />
-            <span>bun add @kain/ui</span>
+            <span>bun add @kain-ui/ui</span>
             {copiedInit() ? (
               <Check class="size-3.5 text-success" />
             ) : (
@@ -337,7 +337,7 @@ export function HomePage(props: HomePageProps) {
                               <Badge color="success" variant="flat">Live</Badge>
                             </div>
                             <CardDescription>
-                              Interactive components imported from @kain/ui.
+                              Interactive components imported from @kain-ui/ui.
                             </CardDescription>
                           </CardHeader>
                           <CardContent class="space-y-3">
@@ -384,8 +384,8 @@ export function HomePage(props: HomePageProps) {
                             </span>
                           </div>
                           <div class="space-y-1.5 leading-relaxed">
-                            <p class="text-sky-400">$ bun add @kain/ui</p>
-                            <p class="text-emerald-400">✔ Installed @kain/ui (all 8 components)</p>
+                            <p class="text-sky-400">$ bun add @kain-ui/ui</p>
+                            <p class="text-emerald-400">✔ Installed @kain-ui/ui (all 8 components)</p>
                             <p class="pt-1 text-zinc-400">// src/App.tsx</p>
                             <p class="text-zinc-100">import &#123; Button, Input, Dialog &#125; from &quot;@kain&quot;;</p>
                           </div>

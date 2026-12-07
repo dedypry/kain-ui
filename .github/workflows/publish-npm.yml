@@ -65,7 +65,7 @@ jobs:
           bun run typecheck
           bun run build:cli
 
-      - name: Publish @kain/ui to npm
+      - name: Publish @kain-ui/ui to npm
         working-directory: packages/ui
         run: npm publish --access public
         env:

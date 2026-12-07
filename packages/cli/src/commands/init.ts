@@ -13,7 +13,7 @@ import {
   installDependencies,
 } from "../utils/package-manager";
 
-const STYLE_IMPORT = '@import "@kain/ui/styles/kain.css";';
+const STYLE_IMPORT = '@import "@kain-ui/ui/styles/kain.css";';
 
 export interface InitOptions {
   yes?: boolean;
@@ -29,7 +29,7 @@ function injectStyleImport(cssFilePath: string): "created" | "injected" | "skipp
   }
 
   const existingCss = readFileSync(cssFilePath, "utf-8");
-  if (existingCss.includes("@kain/ui/styles")) {
+  if (existingCss.includes("@kain-ui/ui/styles")) {
     return "skipped";
   }
 
@@ -78,7 +78,7 @@ export async function runInitCommand(options: InitOptions): Promise<void> {
   writeConfig(config, cwd);
   console.log(`${kleur.green("✔")} Created ${kleur.bold("kain.json")}`);
 
-  // 2. Inject @import "@kain/ui/styles/kain.css"; without overwriting existing CSS
+  // 2. Inject @import "@kain-ui/ui/styles/kain.css"; without overwriting existing CSS
   const fullCssPath = path.resolve(cwd, config.cssFile);
   const cssStatus = injectStyleImport(fullCssPath);
 
@@ -96,13 +96,13 @@ export async function runInitCommand(options: InitOptions): Promise<void> {
     );
   }
 
-  // 3. Install @kain/ui (includes all components at once)
+  // 3. Install @kain-ui/ui (includes all components at once)
   if (!options.skipInstall) {
-    const missingDeps = getMissingDependencies(["@kain/ui"], cwd);
+    const missingDeps = getMissingDependencies(["@kain-ui/ui"], cwd);
     if (missingDeps.length > 0) {
       const pm = detectPackageManager(cwd);
       console.log(
-        `\n${kleur.cyan("→")} Installing ${kleur.bold("@kain/ui")} with ${kleur.bold(pm)}...`,
+        `\n${kleur.cyan("→")} Installing ${kleur.bold("@kain-ui/ui")} with ${kleur.bold(pm)}...`,
       );
       const result = installDependencies(missingDeps, pm, cwd);
       if (!result.success) {
@@ -112,7 +112,7 @@ export async function runInitCommand(options: InitOptions): Promise<void> {
           ),
         );
       } else {
-        console.log(`${kleur.green("✔")} Installed @kain/ui (all components included)`);
+        console.log(`${kleur.green("✔")} Installed @kain-ui/ui (all components included)`);
       }
     }
   }
@@ -120,7 +120,7 @@ export async function runInitCommand(options: InitOptions): Promise<void> {
   console.log("");
   console.log(kleur.green().bold("Kain UI is ready! All components are installed."));
   console.log(
-    `Import directly: ${kleur.cyan('import { Button, Input } from "@kain/ui";')}`,
+    `Import directly: ${kleur.cyan('import { Button, Input } from "@kain-ui/ui";')}`,
   );
   console.log("");
 }

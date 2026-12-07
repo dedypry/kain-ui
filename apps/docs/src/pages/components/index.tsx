@@ -5,7 +5,7 @@ import {
   TabsContent,
   TabsList,
   TabsTrigger,
-} from "@kain/ui";
+} from "@kain-ui/ui";
 import { ArrowLeft, ArrowRight, Code2, Eye } from "lucide-solid";
 import { CodeBlock } from "../../components/CodeBlock";
 import { CopyButton } from "../../components/CopyButton";

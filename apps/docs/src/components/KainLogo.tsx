@@ -1,5 +1,5 @@
 import { createUniqueId } from "solid-js";
-import { cn } from "@kain/ui";
+import { cn } from "@kain-ui/ui";
 
 export interface KainLogoProps {
   class?: string;

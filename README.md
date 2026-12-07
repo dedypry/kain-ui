@@ -20,7 +20,7 @@ Terinspirasi dari tekstur **kain** yang halus, ringan, dan fleksibel:
 ```text
 kain-ui/
 ├── packages/
-│   ├── ui/          # Paket komponen inti (@kain/ui), utilitas cn(), dan tema CSS
+│   ├── ui/          # Paket komponen inti (@kain-ui/ui), utilitas cn(), dan tema CSS
 │   └── cli/         # CLI installer siap publish ke npm (kain-ui)
 └── apps/
     └── docs/        # Website dokumentasi & live interactive playground (Vite + SolidJS)
@@ -28,10 +28,10 @@ kain-ui/
 
 ## Instalasi Cepat (Sekali Install, Semua Komponen Tersedia)
 
-### 1. Install Paket `@kain/ui`
+### 1. Install Paket `@kain-ui/ui`
 
 ```bash
-bun add @kain/ui
+bun add @kain-ui/ui
 ```
 
 ### 2. Import Styles Global
@@ -39,7 +39,7 @@ bun add @kain/ui
 Tambahkan di bagian atas `src/index.css`:
 
 ```css
-@import "@kain/ui/styles/kain.css";
+@import "@kain-ui/ui/styles/kain.css";
 
 @tailwind base;
 @tailwind components;
@@ -49,7 +49,7 @@ Tambahkan di bagian atas `src/index.css`:
 ### 3. Import Komponen Langsung
 
 ```tsx
-import { Button, Input, Card, Dialog } from "@kain/ui";
+import { Button, Input, Card, Dialog } from "@kain-ui/ui";
 // atau gunakan alias "@kain" di vite.config.ts & tsconfig.json:
 // import { Button, Input } from "@kain";
 ```

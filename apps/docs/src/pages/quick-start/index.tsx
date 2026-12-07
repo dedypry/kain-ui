@@ -15,12 +15,12 @@ export interface QuickStartPageProps {
 }
 
 const LLM_SETUP_PROMPT = `Set up Kain UI in this SolidJS + Tailwind CSS project:
-1. Install the all-in-one package: \`bun add @kain/ui\` (all components included).
-2. Import styles in src/index.css: \`@import "@kain/ui/styles/kain.css";\`.
-3. Add "./node_modules/@kain/ui/src/**/*.{ts,tsx}" to tailwind.config.ts content.
-4. Optionally alias "@kain" to "@kain/ui" in vite.config.ts and tsconfig.json, then import components directly: \`import { Button, Input, Card } from "@kain";\`.`;
+1. Install the all-in-one package: \`bun add @kain-ui/ui\` (all components included).
+2. Import styles in src/index.css: \`@import "@kain-ui/ui/styles/kain.css";\`.
+3. Add "./node_modules/@kain-ui/ui/src/**/*.{ts,tsx}" to tailwind.config.ts content.
+4. Optionally alias "@kain" to "@kain-ui/ui" in vite.config.ts and tsconfig.json, then import components directly: \`import { Button, Input, Card } from "@kain";\`.`;
 
-const STYLES_SNIPPET = `@import "@kain/ui/styles/kain.css";
+const STYLES_SNIPPET = `@import "@kain-ui/ui/styles/kain.css";
 
 @tailwind base;
 @tailwind components;
@@ -48,14 +48,14 @@ export default {
   content: [
     "./index.html",
     "./src/**/*.{ts,tsx}",
-    "./node_modules/@kain/ui/src/**/*.{ts,tsx}",
+    "./node_modules/@kain-ui/ui/src/**/*.{ts,tsx}",
   ],
 } satisfies Config;`;
 
 const ALIAS_SNIPPET = `// vite.config.ts (optional shorthand for "@kain")
 export default defineConfig({
   resolve: {
-    alias: [{ find: /^@kain$/, replacement: "@kain/ui" }],
+    alias: [{ find: /^@kain$/, replacement: "@kain-ui/ui" }],
   },
 });`;
 
@@ -202,17 +202,17 @@ export function QuickStartPage(props: QuickStartPageProps) {
         </h2>
         <p class="text-sm leading-relaxed text-muted-foreground">
           Install{" "}
-          <code class="font-mono text-xs text-foreground">@kain/ui</code>{" "}
+          <code class="font-mono text-xs text-foreground">@kain-ui/ui</code>{" "}
           once. All components (Button, Input, Label, Card, Badge, Dialog, Tabs,
           Switch) and Kobalte primitives are included out of the box — no need
           to add components one by one.
         </p>
         <PackageCommandTabs
           commands={{
-            bun: "bun add @kain/ui",
-            pnpm: "pnpm add @kain/ui",
-            npm: "npm install @kain/ui",
-            yarn: "yarn add @kain/ui",
+            bun: "bun add @kain-ui/ui",
+            pnpm: "pnpm add @kain-ui/ui",
+            npm: "npm install @kain-ui/ui",
+            yarn: "yarn add @kain-ui/ui",
           }}
         />
       </section>
@@ -243,7 +243,7 @@ export function QuickStartPage(props: QuickStartPageProps) {
               Import order matters:
             </strong>{" "}
             place{" "}
-            <code class="font-mono">@import &quot;@kain/ui/styles/kain.css&quot;;</code>{" "}
+            <code class="font-mono">@import &quot;@kain-ui/ui/styles/kain.css&quot;;</code>{" "}
             at the top of your stylesheet so theme variables resolve before
             custom overrides.
           </span>
@@ -267,7 +267,7 @@ export function QuickStartPage(props: QuickStartPageProps) {
         />
         <p class="text-sm leading-relaxed text-muted-foreground">
           You can import directly from{" "}
-          <code class="font-mono text-xs text-foreground">@kain/ui</code>, or
+          <code class="font-mono text-xs text-foreground">@kain-ui/ui</code>, or
           add this one-line Vite alias if you prefer importing from{" "}
           <code class="font-mono text-xs text-foreground">@kain</code>:
         </p>
