@@ -1,6 +1,6 @@
 {
   "name": "kain-cli",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "CLI installer for Kain UI — modern SolidJS components built with Tailwind CSS and @kobalte/core.",
   "homepage": "https://dedypry.github.io/kain-ui/",
   "repository": {
