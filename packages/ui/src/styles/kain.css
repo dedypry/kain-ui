@@ -1,0 +1,308 @@
+/* Kain UI — Soft Minimalist Design Tokens */
+:root {
+  color-scheme: light;
+
+  --background: 40 20% 99%;
+  --foreground: 224 22% 14%;
+
+  --card: 0 0% 100%;
+  --card-foreground: 224 22% 14%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 224 22% 14%;
+
+  --primary: 212 100% 47%;
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 240 5% 88%;
+  --secondary-foreground: 240 6% 12%;
+
+  --muted: 36 14% 95%;
+  --muted-foreground: 220 10% 46%;
+
+  --accent: 220 18% 93%;
+  --accent-foreground: 224 24% 16%;
+
+  --destructive: 339 90% 51%;
+  --destructive-foreground: 0 0% 100%;
+
+  --danger: 339 90% 51%;
+  --danger-foreground: 0 0% 100%;
+
+  --success: 146 79% 40%;
+  --success-foreground: 0 0% 100%;
+
+  --warning: 37 91% 55%;
+  --warning-foreground: 28 90% 12%;
+
+  --info: 199 89% 48%;
+  --info-foreground: 0 0% 100%;
+
+  --border: 34 14% 89%;
+  --input: 34 14% 87%;
+  --ring: 224 32% 28%;
+
+  --radius: 5px;
+
+  /* Dialog global defaults (size=2xl, backdrop=opaque, placement=center) */
+  --dialog-max-width: 42rem;
+  --dialog-backdrop-bg: rgb(0 0 0 / 0.5);
+  --dialog-backdrop-blur: 0px;
+  --dialog-placement: center;
+}
+
+.dark {
+  color-scheme: dark;
+
+  --background: 225 18% 8%;
+  --foreground: 36 16% 95%;
+
+  --card: 225 16% 11%;
+  --card-foreground: 36 16% 95%;
+
+  --popover: 225 16% 11%;
+  --popover-foreground: 36 16% 95%;
+
+  --primary: 212 100% 54%;
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 240 5% 22%;
+  --secondary-foreground: 0 0% 95%;
+
+  --muted: 224 14% 15%;
+  --muted-foreground: 220 10% 62%;
+
+  --accent: 224 15% 19%;
+  --accent-foreground: 36 18% 95%;
+
+  --destructive: 339 90% 58%;
+  --destructive-foreground: 0 0% 100%;
+
+  --danger: 339 90% 58%;
+  --danger-foreground: 0 0% 100%;
+
+  --success: 146 72% 45%;
+  --success-foreground: 152 60% 8%;
+
+  --warning: 38 92% 58%;
+  --warning-foreground: 28 90% 10%;
+
+  --info: 199 92% 55%;
+  --info-foreground: 210 50% 8%;
+
+  --border: 224 13% 19%;
+  --input: 224 13% 21%;
+  --ring: 36 20% 80%;
+
+  --dialog-backdrop-bg: rgb(0 0 0 / 0.7);
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@keyframes kain-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes kain-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes kain-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes kain-modal-out {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(6px) scale(0.97);
+  }
+}
+
+.kain-overlay {
+  will-change: opacity;
+}
+
+.kain-overlay[data-expanded] {
+  animation: kain-fade-in 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.kain-overlay[data-closed] {
+  animation: kain-fade-out 180ms cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+
+.kain-modal-content {
+  will-change: transform, opacity;
+}
+
+.kain-modal-content[data-expanded] {
+  animation: kain-modal-in 260ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.kain-modal-content[data-closed] {
+  animation: kain-modal-out 180ms cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+
+@keyframes kain-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes kain-toast-out {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.96);
+  }
+}
+
+.kain-toast-in {
+  animation: kain-toast-in 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: transform, opacity;
+}
+
+.kain-toast-out {
+  animation: kain-toast-out 160ms cubic-bezier(0.4, 0, 1, 1) forwards;
+  will-change: transform, opacity;
+}
+
+@keyframes kain-tab-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.kain-tab-content {
+  animation: kain-tab-in 200ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: transform, opacity;
+}
+
+@keyframes kain-popover-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes kain-popover-out {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-3px) scale(0.97);
+  }
+}
+
+.kain-popover-content {
+  will-change: transform, opacity;
+}
+
+.kain-popover-content[data-expanded] {
+  animation: kain-popover-in 170ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.kain-popover-content[data-closed] {
+  animation: kain-popover-out 130ms cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+
+@keyframes kain-accordion-down {
+  from {
+    height: 0;
+    opacity: 0;
+  }
+  to {
+    height: var(--kb-accordion-content-height);
+    opacity: 1;
+  }
+}
+
+@keyframes kain-accordion-up {
+  from {
+    height: var(--kb-accordion-content-height);
+    opacity: 1;
+  }
+  to {
+    height: 0;
+    opacity: 0;
+  }
+}
+
+.kain-accordion-content {
+  overflow: hidden;
+}
+
+.kain-accordion-content[data-expanded] {
+  animation: kain-accordion-down 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.kain-accordion-content[data-closed] {
+  animation: kain-accordion-up 180ms cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kain-overlay[data-expanded],
+  .kain-overlay[data-closed],
+  .kain-modal-content[data-expanded],
+  .kain-modal-content[data-closed],
+  .kain-toast-in,
+  .kain-toast-out,
+  .kain-tab-content,
+  .kain-popover-content[data-expanded],
+  .kain-popover-content[data-closed],
+  .kain-accordion-content[data-expanded],
+  .kain-accordion-content[data-closed] {
+    animation-duration: 1ms;
+  }
+}

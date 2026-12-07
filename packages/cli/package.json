@@ -1,0 +1,38 @@
+{
+  "name": "kain-ui",
+  "version": "0.1.0",
+  "description": "CLI installer for Kain UI — modern SolidJS components built with Tailwind CSS and @kobalte/core.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "kain-ui": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "registry"
+  ],
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "kleur": "^4.1.5",
+    "prompts": "^2.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/prompts": "^2.4.9",
+    "typescript": "^5.7.3"
+  },
+  "keywords": [
+    "solidjs",
+    "solid-js",
+    "ui",
+    "tailwindcss",
+    "kobalte",
+    "components",
+    "cli",
+    "kain-ui"
+  ]
+}

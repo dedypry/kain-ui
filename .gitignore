@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+packages/cli/registry/
+apps/docs/dist/

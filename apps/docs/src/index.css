@@ -1,0 +1,108 @@
+@import "@kain/ui/styles/kain.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 96.1%;
+  --foreground: 240 6% 7%;
+  --card: 0 0% 100%;
+  --card-foreground: 240 6% 7%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 240 6% 7%;
+  --primary: 212 100% 47%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 240 5% 88%;
+  --secondary-foreground: 240 6% 12%;
+  --muted: 240 5% 92.5%;
+  --muted-foreground: 240 4% 46%;
+  --accent: 240 5% 91%;
+  --accent-foreground: 240 6% 10%;
+  --border: 240 5% 89%;
+  --input: 240 5% 87%;
+  --ring: 212 100% 47%;
+  --danger: 339 90% 51%;
+  --danger-foreground: 0 0% 100%;
+  --success: 146 79% 40%;
+  --success-foreground: 0 0% 100%;
+  --warning: 37 91% 55%;
+  --warning-foreground: 28 90% 12%;
+  --info: 199 89% 48%;
+  --info-foreground: 0 0% 100%;
+  --radius: 5px;
+  --dialog-max-width: 42rem;
+  --dialog-backdrop-bg: rgb(0 0 0 / 0.5);
+  --dialog-backdrop-blur: 0px;
+  --dialog-placement: center;
+  --kain-accent: #0485f7;
+  --kain-surface: #ececee;
+  --kain-surface-hover: #e4e4e7;
+}
+
+.dark {
+  --background: 240 10% 3.9%;
+  --foreground: 0 0% 96%;
+  --card: 240 6% 8.5%;
+  --card-foreground: 0 0% 96%;
+  --popover: 240 6% 9%;
+  --popover-foreground: 0 0% 96%;
+  --primary: 212 100% 54%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 240 5% 22%;
+  --secondary-foreground: 0 0% 95%;
+  --muted: 240 5% 13.5%;
+  --muted-foreground: 240 5% 60%;
+  --accent: 240 5% 16%;
+  --accent-foreground: 0 0% 96%;
+  --border: 240 5% 17%;
+  --input: 240 5% 19%;
+  --ring: 212 100% 54%;
+  --danger: 339 90% 58%;
+  --danger-foreground: 0 0% 100%;
+  --success: 146 72% 45%;
+  --success-foreground: 152 60% 8%;
+  --warning: 38 92% 58%;
+  --warning-foreground: 28 90% 10%;
+  --info: 199 92% 55%;
+  --info-foreground: 210 50% 8%;
+  --dialog-backdrop-bg: rgb(0 0 0 / 0.7);
+  --kain-accent: #0485f7;
+  --kain-surface: #141417;
+  --kain-surface-hover: #1c1c21;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.kain-surface {
+  background-color: var(--kain-surface);
+}
+
+.kain-dot-grid {
+  background-image: radial-gradient(
+    hsl(var(--foreground) / 0.08) 1px,
+    transparent 1px
+  );
+  background-size: 18px 18px;
+}
+
+.dark .kain-dot-grid {
+  background-image: radial-gradient(
+    hsl(var(--foreground) / 0.1) 1px,
+    transparent 1px
+  );
+}
+
+.kain-glass {
+  background-color: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.dark .kain-glass {
+  background-color: rgba(20, 20, 23, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
