@@ -5,6 +5,24 @@
     "access": "public"
   },
   "description": "All-in-one modern SolidJS UI component library built with Tailwind CSS and @kobalte/core.",
+  "homepage": "https://dedypry.github.io/kain-ui/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dedypry/kain-ui.git",
+    "directory": "packages/ui"
+  },
+  "bugs": {
+    "url": "https://github.com/dedypry/kain-ui/issues"
+  },
+  "keywords": [
+    "solidjs",
+    "solid-js",
+    "ui",
+    "components",
+    "tailwindcss",
+    "kobalte",
+    "kain-ui"
+  ],
   "license": "MIT",
   "type": "module",
   "main": "./src/index.ts",

@@ -2,6 +2,15 @@
   "name": "kain-ui",
   "version": "0.1.1",
   "description": "CLI installer for Kain UI — modern SolidJS components built with Tailwind CSS and @kobalte/core.",
+  "homepage": "https://dedypry.github.io/kain-ui/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dedypry/kain-ui.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/dedypry/kain-ui/issues"
+  },
   "license": "MIT",
   "type": "module",
   "bin": {
